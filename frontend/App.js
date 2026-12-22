@@ -99,7 +99,7 @@ export default function App() {
 
 
 
-  return (
+  return ( //Style for mobile 
     <View style={styles.container}>
       <Text style={styles.title}>TODO List</Text>
 
